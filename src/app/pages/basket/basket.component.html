@@ -1,0 +1,25 @@
+
+<section *ngIf="products.length === 0" class="empty-basket container__narrow">
+  <h2 class="empty-basket__title">{{user?.name ? user.name + "'s" : 'Your'}} cart is empty</h2>
+  <p class="empty-basket__text">Add products to your cart to process with checkout</p>
+
+  <div class="empty-basket__actions">
+    <button class="globs-btn" (click)="goBack()">Go Back</button>
+    <button class="globs-btn" (click)="goToProducts()">Browse Products</button>
+  </div>
+</section>
+
+<section *ngIf="products.length > 0" class="basket container__narrow">
+  <h3 class="basket__title">{{user?.name}}'s Cart</h3>
+
+  <app-basket-product *ngFor="let product of products" [product]="product"></app-basket-product>
+
+  <div class="basket-total">
+    <span class="basket-total__label">Total:</span>
+    <span class="basket-total__amount">${{ total.toFixed(2) }}</span>
+    <button class="globs-btn basket-total__btn" (click)="goToCheckout()">Proceed to Checkout</button>
+  </div>
+</section>
+
+
+

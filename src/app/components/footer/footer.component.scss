@@ -1,0 +1,33 @@
+.footer{
+  padding: 48px 0 24px 0;
+  background-color: var(--primary-text-color);
+  color: var(--white-color);
+  margin-top: auto;
+
+  &__container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+  }
+
+  &-nav{
+
+    &__list{
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 68px;
+    }
+    &__link{
+      text-decoration: none;
+      color: var(--white-color);
+      transition: color 0.3s;
+      user-select: none;
+
+      &:hover{
+        color: var(--bg-red-dark);
+      }
+    }
+  }
+}

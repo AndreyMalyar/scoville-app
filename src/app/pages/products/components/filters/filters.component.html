@@ -1,0 +1,25 @@
+<aside class="filters">
+  <div class="keyword-box" *ngIf="keywords.length">
+    <div
+      class="keyword-box__item"
+      *ngFor="let key of keywords"
+    >
+      <span class="keyword-box__title">{{key.name}}</span>
+      <button class="keyword-box__btn" (click)="deleteFilter(key.id)">x</button>
+    </div>
+  </div>
+
+  <div *ngFor="let block of filters" class="filters__block">
+    <p class="filters__block--title">{{block.title}}</p>
+    <div *ngFor="let filter of block.list" class="filters__item">
+      <input
+        type="checkbox"
+        class="filters_checkbox"
+        [id]="filter.id"
+        [checked]="filter.check"
+        (change)="changeFilters(filter)"
+      />
+      <label [for]="filter.id">{{filter.name}}</label>
+    </div>
+  </div>
+</aside>

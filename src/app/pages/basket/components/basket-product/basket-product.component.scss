@@ -1,0 +1,108 @@
+.basket-product {
+  display: flex;
+  gap: 24px;
+  background-color: var(--bg-gray-light);
+  padding: 24px;
+  border-radius: 10px;
+
+  &__img{
+    width: 160px;
+    object-fit: cover;
+  }
+
+  &__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  &__title{
+    font-size: 24px;
+    line-height: var(--line-height-tight);
+  }
+
+  &__price{
+    font-size: 36px;
+    font-weight: 600;
+
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__unit{
+    padding: 8px;
+    background-color: var(--bg-red-light);
+    border-radius: 8px;
+
+    font-size: 16px;
+    line-height: var(--line-height-tight);
+    color: var(--bg-red-dark);
+  }
+
+  &__control{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+}
+
+.details-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  padding: 7px 15px;
+  background-color: var(--white-color);
+  border-radius: 8px;
+  border: 1px solid var(--secondary-text-color);
+  &__btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 16px;
+    height: 16px;
+
+    background-color: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+    & svg {
+      display: block;
+    }
+  }
+  &__value{
+    font-weight: 500;
+    user-select: none;
+  }
+
+  &__btn-remove{
+    height: 100%;
+    background-color: inherit;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--secondary-text-color);
+    border-radius: 8px;
+    transition: 0.2s;
+
+    &:hover{
+      background-color: var(--bg-red-light);
+      color: var(--bg-red-dark);
+    }
+    &:hover svg path {
+      stroke: var(--bg-red-dark);
+    }
+  }
+}
+
+

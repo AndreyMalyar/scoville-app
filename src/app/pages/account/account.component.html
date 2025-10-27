@@ -1,0 +1,33 @@
+<section class="account">
+  <div class="container__narrow">
+    <h2 class="account__title">Account Information</h2>
+
+    <div class="account__info">
+      <h3 class="account__subtitle">Welcome {{user?.name}} your Personal Info</h3>
+
+      <div class="account__field">
+        <span class="account__label">Name:</span>
+        <span class="account__value">{{user?.name}}</span>
+      </div>
+
+      <div class="account__field">
+        <span class="account__label">Email:</span>
+        <span class="account__value">{{user?.email}}</span>
+      </div>
+
+      <div class="account__field">
+        <span class="account__label">Password:</span>
+        <span class="account__value">{{user?.password}}</span>
+      </div>
+
+      <div class="account__actions">
+        <button class="account__btn account__btn--logout" (click)="logOut()">
+          Log Out
+        </button>
+        <button class="account__btn account__btn--delete" (click)="deleteAccount()">
+          Delete Account
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

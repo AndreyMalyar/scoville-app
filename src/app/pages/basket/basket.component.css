@@ -1,0 +1,48 @@
+.empty-basket {
+  margin: 64px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.empty-basket__title {
+  font-weight: 600;
+  font-size: 24px;
+}
+.empty-basket__text {
+  text-align: center;
+  color: var(--secondary-text-color);
+}
+.empty-basket__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.basket {
+  margin: 64px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.basket__title {
+  font-weight: 600;
+  font-size: 24px;
+}
+.basket-total {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  gap: 24px;
+}
+.basket-total__label, .basket-total__amount {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+}
+.basket-total__btn {
+  width: 100%;
+}
+
+/*# sourceMappingURL=basket.component.css.map */

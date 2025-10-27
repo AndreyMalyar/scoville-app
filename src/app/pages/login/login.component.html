@@ -1,0 +1,74 @@
+
+<section class="signIn">
+  <h2 class="signIn__title">Sign In</h2>
+  <form
+    class="form"
+    #loginForm='ngForm'
+    (ngSubmit)="onSubmit()"
+  >
+    <div class="form__group">
+      <label class="form__label">Email:</label>
+      <input
+        class="form__input"
+        [class.form__input--error]="email.invalid && (email.dirty || email.touched)"
+        type="email"
+        name="email"
+        [(ngModel)]="userData.email"
+        required
+        email
+        #email='ngModel'
+        placeholder="Value"
+      />
+    </div>
+
+    <div class="form__group">
+      <label class="form__label">Password:</label>
+      <input
+        class="form__input"
+        type="password"
+        name="password"
+        [(ngModel)]="userData.password"
+        required
+        minlength="3"
+        #password='ngModel'
+        placeholder="Value"
+      />
+    </div>
+    <p *ngIf="error" class="form__error form__error--server">{{error}}</p>
+    <button
+      type="submit"
+      class="form__button"
+      [disabled]="loginForm.invalid"
+    >
+      Sign In
+    </button>
+
+    <button
+      type="button"
+      class="form__link"
+      (click)="forgotPassword()"
+    >
+      Forgot password?
+    </button>
+
+    <div *ngIf="email.invalid && (email.dirty || email.touched)" class="form__error">
+      <div *ngIf="email.hasError('required')">
+        Email is required
+      </div>
+      <div *ngIf="email.hasError('email')">
+        Please enter a valid email address
+      </div>
+    </div>
+
+    <div *ngIf="password.invalid && (password.dirty || password.touched)" class="form__error">
+      <div *ngIf="password.hasError('required')">
+        Password is required
+      </div>
+      <div *ngIf="password.hasError('minlength')">
+        Password must be at least 3 characters
+      </div>
+    </div>
+
+  </form>
+</section>
+

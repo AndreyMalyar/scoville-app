@@ -1,0 +1,11 @@
+<section class="reviews-section">
+  <h2 class="reviews-section__title">Latest reviews</h2>
+
+  <div class="reviews-section__list">
+    <app-review-card
+      *ngFor="let review of randomReviews"
+      [review]="review"
+    >
+    </app-review-card>
+  </div>
+</section>

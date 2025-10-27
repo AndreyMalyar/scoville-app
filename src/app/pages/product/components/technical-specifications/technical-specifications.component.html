@@ -1,0 +1,35 @@
+<section class="specifications" *ngIf="specifications">
+  <div class="specifications__header" (click)="toggle()">
+    <h3 class="specifications__title">Technical Specifications</h3>
+    <svg
+      class="specifications__arrow"
+      [class.specifications__arrow--open]="isOpen"
+      width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M11 6L6 1L1 6" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </div>
+
+  <div
+    class="specifications__content"
+    [class.specifications__content--open]="isOpen"
+  >
+    <ul class="specifications__list">
+      <li class="specifications__item">
+        <strong>Origin:</strong> {{specifications.origin}}
+      </li>
+      <li class="specifications__item">
+        <strong>Scoville Heat Units (SHU):</strong> {{specifications.scovilleUnits}}
+      </li>
+      <li class="specifications__item">
+        <strong>Flavor Profile:</strong> {{specifications.flavorProfile}}
+      </li>
+      <li class="specifications__item">
+        <strong>Recommended Uses:</strong> {{specifications.uses}}
+      </li>
+      <li class="specifications__item">
+        <strong>Warning::</strong> {{specifications.warning}}
+      </li>
+    </ul>
+  </div>
+</section>

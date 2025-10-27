@@ -1,0 +1,15 @@
+.reviews-section {
+  padding: 64px 0;
+}
+.reviews-section__title {
+  font-weight: 600;
+  font-size: 24px;
+}
+.reviews-section__list {
+  margin-top: 48px;
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+/*# sourceMappingURL=reviews-list.component.css.map */

@@ -1,0 +1,39 @@
+<nav class="nav">
+  <div class="container nav__container">
+    <div class="nav__logo" [routerLink]="'/home'">
+      <img class="nav__logo-img" src="/assets/images/logo.png" alt="logo">
+      <h3 class="nav__logo-name">The Scoville Inferno</h3>
+    </div>
+    <div class="nav__wrap">
+      <ul class="nav__menu">
+        <li class="nav__item" *ngFor="let item of list">
+          <a class="nav__link" [routerLink]="item.link">{{ item.name }}</a>
+        </li>
+      </ul>
+
+      @if(user){
+        <!-- Для зарегистрированных пользователей -->
+        <div class="nav__icons">
+          <button class="nav__icon-btn" [routerLink]="'/account'" >
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="15.9998" cy="9.33333" r="5.33333" stroke-width="2" stroke-linecap="round"/>
+              <path d="M7.52905 22.9361C8.39084 20.1976 11.1049 18.6667 13.9758 18.6667H18.0239C20.8948 18.6667 23.6088 20.1976 24.4706 22.9361C24.8583 24.1679 25.185 25.5685 25.2942 27.0008C25.3362 27.5515 24.8855 28 24.3332 28H7.6665C7.11422 28 6.66345 27.5515 6.70544 27.0008C6.81466 25.5685 7.1414 24.1679 7.52905 22.9361Z" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button class="nav__icon-btn" [routerLink]="'/basket'">
+            <svg width="33" height="37" viewBox="0 0 33 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.5 8.16667L6.5 1.5H26.5L31.5 8.16667M1.5 8.16667V31.5C1.5 32.3841 1.85119 33.2319 2.47631 33.857C3.10143 34.4821 3.94928 34.8333 4.83333 34.8333H28.1667C29.0507 34.8333 29.8986 34.4821 30.5237 33.857C31.1488 33.2319 31.5 32.3841 31.5 31.5V8.16667M1.5 8.16667H31.5M23.1667 14.8333C23.1667 16.6014 22.4643 18.2971 21.214 19.5474C19.9638 20.7976 18.2681 21.5 16.5 21.5C14.7319 21.5 13.0362 20.7976 11.786 19.5474C10.5357 18.2971 9.83333 16.6014 9.83333 14.8333"  stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      } @else {
+        <!-- Для незарегистрированных пользователей -->
+        <div class="nav__auth-buttons">
+          <button class="nav__auth-btn" (click)="goToLogin()">Sign in</button>
+          <button class="nav__auth-btn nav__auth-btn_dark" (click)="goToRegister()">Register</button>
+        </div>
+      }
+
+    </div>
+  </div>
+</nav>

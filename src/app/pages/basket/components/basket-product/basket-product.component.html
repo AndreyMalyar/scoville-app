@@ -1,0 +1,35 @@
+
+
+<div class="basket-product">
+  <img class="basket-product__img" [src]="product?.image" [alt]="product?.title">
+  <div class="basket-product__container">
+    <h3 class="basket-product__title">{{product?.title}}</h3>
+    <p class="basket-product__price">
+      {{product?.totalPrice | currency: 'USD': 'symbol': '1.2-2'}}
+      <span class="basket-product__unit">{{ product?.unit }}</span>
+    </p>
+
+
+    <div class="basket-product__control">
+      <div class="details-counter">
+        <button class="details-counter__btn" (click)="decrementAmount()">
+          <svg width="11" height="2" viewBox="0 0 11 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0.799988 0.799988H10.1333" stroke="#1E1E1E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <span class="details-counter__value">{{ product?.amount }}</span>
+        <button class="details-counter__btn" (click)="incrementAmount()">
+          <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.46665 0.799988V10.1333M0.799988 5.46665H10.1333" stroke="#1E1E1E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <button class="details-counter__btn-remove" (click)="removeProduct()">
+        remove
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 1L1 9M1 1L9 9" stroke="#2C2C2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>

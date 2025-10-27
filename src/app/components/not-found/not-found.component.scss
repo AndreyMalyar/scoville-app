@@ -1,0 +1,45 @@
+// переделать стили !!!
+
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  padding: 40px 20px;
+
+  &__title {
+    font-size: 120px;
+    font-weight: bold;
+    color: #CC0000;
+    margin: 0;
+  }
+
+  &__subtitle {
+    font-size: 32px;
+    margin: 16px 0;
+    color: #333;
+  }
+
+  &__text {
+    font-size: 18px;
+    color: #666;
+    max-width: 500px;
+    margin: 16px 0 32px;
+  }
+
+  &__link {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: #CC0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: #990000;
+    }
+  }
+}

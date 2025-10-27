@@ -1,0 +1,100 @@
+.nav{
+  padding: 27px 0;
+
+  &__container{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+
+    &-img{
+      width: 60px;
+    }
+    &-name{
+      font-weight: 700;
+      font-size: 24px;
+      line-height: var(--line-height-tight);
+    }
+  }
+
+  &__menu{
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  &__item{
+    padding: 8px;
+  }
+  &__link{
+    text-decoration: none;
+    line-height: var(--line-height-tight);
+    color: var(--primary-text-color);
+    transition: 0.3s;
+
+    &:hover{
+      color: var(--bg-red-dark);
+    }
+  }
+  &__wrap{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  &__auth-buttons{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  &__auth-btn{
+    line-height: var(--line-height-tight);
+    color: var(--primary-text-color);
+    padding: 8px 20px;
+
+    background: var(--bg-gray-medium);
+    border: 1px solid #767676;
+    border-radius: 8px;
+    cursor: pointer;
+
+
+    &_dark{
+      color: var(--white-color);
+      background: var(--primary-text-color);
+    }
+  }
+
+  &__icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
+  &__icon-btn {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+
+    & > svg {
+      stroke: #111D13;
+      transition: 0.3s;
+    }
+    &:hover svg{
+      stroke: var(--bg-red-dark);
+    }
+  }
+}
+
+
+

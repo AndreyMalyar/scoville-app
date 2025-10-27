@@ -1,0 +1,335 @@
+{
+  "peppers": [
+    {
+      "id": "1",
+      "title": "Ghost Pepper Powder",
+      "image": "./assets/products/image_1.jpg",
+      "desc": "A lingering heat that will haunt you",
+      "price": 6.66,
+      "unit": "per 50g",
+      "description": [
+        "Ghost Pepper, or Bhut Jolokia, is a true legend in the world of heat. Hailing from Northeast India, it was the first pepper to breach the 1 million Scoville mark, and its reputation is absolutely earned. Its burn isn't just intense—it's a slow, all-consuming fire.",
+        "Don't be fooled by its initial, delicate sweetness and fruity notes. After about 30-45 seconds, the pepper's true nature is unleashed: an intense, merciless wave of fire that will make you question all of your life choices.",
+        "Our powder is hermetically sealed to preserve maximum freshness and demonic potency. Use it to craft extremely hot chili, sauces, or marinades. Start with microscopic amounts. You have been warned."
+      ],
+      "specifications": {
+        "origin": "Northeast India",
+        "scovilleUnits": "855,000 - 1,041,427",
+        "flavorProfile": "Deceptively sweet, fruity, then overwhelmingly fiery.",
+        "uses": "Extreme sauces, chili cook-offs, dares.",
+        "warning": "Use in a well-ventilated area. Keep away from children, pets, and common sense."
+      }
+    },
+    {
+      "id": "2",
+      "title": "Mango Habanero Mercy Sauce",
+      "image": "./assets/products/image_2.jpg",
+      "desc": "Lures you in with sweetness, then bites",
+      "price": 8.5,
+      "unit": "per 250ml",
+      "description": [
+        "The perfect balance between tropical sweetness and searing heat.",
+        "Ripe mango softens the fiery character of habanero peppers.",
+        "Excellent with chicken, fish, and salads."
+      ],
+      "specifications": {
+        "origin": "Mexico / Thailand",
+        "scovilleUnits": "100,000 - 350,000",
+        "flavorProfile": "Sweet mango with citrus notes and spicy finish.",
+        "uses": "Marinades, meat glaze, dip sauce.",
+        "warning": "May cause addiction. Store in refrigerator."
+      }
+    },
+    {
+      "id": "3",
+      "title": "Trinidad Scorpion Venom",
+      "image": "./assets/products/image_3.jpg",
+      "desc": "A blistering sting you won't forget",
+      "price": 12.99,
+      "unit": "per 100ml",
+      "description": [
+        "One of the hottest peppers on the planet, with a vicious sting.",
+        "Named for its scorpion-like tail and equally painful bite.",
+        "Not for the faint of heart or weak of stomach."
+      ],
+      "specifications": {
+        "origin": "Trinidad and Tobago",
+        "scovilleUnits": "1,200,000 - 2,000,000",
+        "flavorProfile": "Fruity, floral, then devastatingly hot.",
+        "uses": "Extreme hot sauces, culinary challenges.",
+        "warning": "Wear gloves when handling. Seriously."
+      }
+    },
+    {
+      "id": "4",
+      "title": "Whole Carolina Reapers (10-pack)",
+      "image": "./assets/products/image_4.jpg",
+      "desc": "A bag full of painful mistakes",
+      "price": 9.99,
+      "unit": "per pack",
+      "description": [
+        "The world's hottest pepper, officially recognized by Guinness.",
+        "Each pepper is a miniature weapon of mass destruction.",
+        "Perfect for making your own extreme sauces or traumatizing friends."
+      ],
+      "specifications": {
+        "origin": "South Carolina, USA",
+        "scovilleUnits": "1,400,000 - 2,200,000",
+        "flavorProfile": "Sweet, fruity, then catastrophically hot.",
+        "uses": "Hot sauce making, extreme cooking challenges.",
+        "warning": "This is not a joke. Handle with extreme caution."
+      }
+    },
+    {
+      "id": "5",
+      "title": "Crybaby's Cayenne Sauce",
+      "image": "./assets/products/image_5.jpg",
+      "desc": "A classic way to learn your lesson",
+      "price": 5,
+      "unit": "per 150ml",
+      "description": [
+        "Classic cayenne pepper sauce with vinegar tang.",
+        "Perfect for beginners or those who respect their taste buds.",
+        "Adds flavor without destroying your meal."
+      ],
+      "specifications": {
+        "origin": "Louisiana, USA",
+        "scovilleUnits": "30,000 - 50,000",
+        "flavorProfile": "Tangy, slightly smoky, moderate heat.",
+        "uses": "Tacos, pizza, eggs, wings.",
+        "warning": "Safe for normal humans."
+      }
+    },
+    {
+      "id": "6",
+      "title": "Satan's Lollipops (3-pack)",
+      "image": "./assets/products/image_6.jpg",
+      "desc": "The sweetest suffering on a stick",
+      "price": 7.77,
+      "unit": "per pack",
+      "description": [
+        "Candy-coated peppers that start sweet and end in tears.",
+        "A cruel trick disguised as a treat.",
+        "Great for pranks, dares, or teaching valuable life lessons."
+      ],
+      "specifications": {
+        "origin": "Handcrafted in Hell",
+        "scovilleUnits": "500,000 - 800,000",
+        "flavorProfile": "Sweet candy coating, then pure regret.",
+        "uses": "Pranks, challenges, revenge.",
+        "warning": "Not suitable for children or anyone with good judgment."
+      }
+    },
+    {
+      "id": "7",
+      "title": "Deceptively Mild Ancho Powder",
+      "image": "./assets/products/image_7.jpg",
+      "desc": "Smoky, gentle, and full of lies",
+      "price": 4.2,
+      "unit": "per 50g",
+      "description": [
+        "Dried poblano peppers ground into rich, smoky powder.",
+        "Mild heat with deep, complex flavor.",
+        "Perfect for mole sauce, chili, and marinades."
+      ],
+      "specifications": {
+        "origin": "Mexico",
+        "scovilleUnits": "1,000 - 2,000",
+        "flavorProfile": "Smoky, slightly sweet, raisin-like notes.",
+        "uses": "Mole sauce, rubs, stews.",
+        "warning": "Surprisingly safe."
+      }
+    },
+    {
+      "id": "8",
+      "title": "The Unforgiving Hot Sauce",
+      "image": "./assets/products/image_8.jpg",
+      "desc": "Made with scorpion peppers and spite",
+      "price": 11.99,
+      "unit": "per 150ml",
+      "description": [
+        "Crafted from Trinidad Scorpion peppers and pure malice.",
+        "This sauce holds grudges and shows no mercy.",
+        "Use sparingly unless you enjoy pain."
+      ],
+      "specifications": {
+        "origin": "Small-batch torture chamber",
+        "scovilleUnits": "1,000,000+",
+        "flavorProfile": "Vindictive heat with citrus undertones.",
+        "uses": "Punishment, extreme flavoring.",
+        "warning": "This sauce is literally mad at you."
+      }
+    },
+    {
+      "id": "9",
+      "title": "Satan's Kiss Chilies",
+      "image": "./assets/products/image_9.jpg",
+      "desc": "Cute round peppers with a cruel punch",
+      "price": 6.2,
+      "unit": "per 100g",
+      "description": [
+        "Small, round, and deceptively adorable.",
+        "Don't let their cute appearance fool you.",
+        "These little devils pack a serious punch."
+      ],
+      "specifications": {
+        "origin": "Southeast Asia",
+        "scovilleUnits": "50,000 - 100,000",
+        "flavorProfile": "Sweet at first, then surprisingly vicious.",
+        "uses": "Stir-fries, pickling, salads.",
+        "warning": "Looks can be deceiving."
+      }
+    },
+    {
+      "id": "10",
+      "title": "Five-Alarm Chili Starter Kit",
+      "image": "./assets/products/image_10.jpg",
+      "desc": "For questioning all your life choices",
+      "price": 19.5,
+      "unit": "per kit",
+      "description": [
+        "Everything you need to make authentic, tear-inducing chili.",
+        "Includes multiple pepper varieties and spice blend.",
+        "Perfect for game day regrets."
+      ],
+      "specifications": {
+        "origin": "Texas, USA",
+        "scovilleUnits": "Varies (50,000 - 500,000)",
+        "flavorProfile": "Complex, layered heat with depth.",
+        "uses": "Chili competitions, impressing guests.",
+        "warning": "Have milk ready."
+      }
+    },
+    {
+      "id": "11",
+      "title": "The Abyss - Pure Evil Extract",
+      "image": "./assets/products/image_11.jpg",
+      "desc": "One drop is a crime. Use with caution",
+      "price": 25,
+      "unit": "per 15ml",
+      "description": [
+        "Pure capsaicin extract that should probably be illegal.",
+        "One drop is enough to ruin an entire pot of chili.",
+        "Sold for novelty purposes only. Do not actually use."
+      ],
+      "specifications": {
+        "origin": "Laboratory of Suffering",
+        "scovilleUnits": "5,000,000+",
+        "flavorProfile": "Pure, concentrated agony.",
+        "uses": "Absolutely nothing practical.",
+        "warning": "This is a weapon, not a condiment."
+      }
+    },
+    {
+      "id": "12",
+      "title": "\"Why Did I Do This?\" Hot Salt",
+      "image": "./assets/products/image_12.jpg",
+      "desc": "A salty, crunchy path to pure regret",
+      "price": 16.2,
+      "unit": "per 200g",
+      "description": [
+        "Sea salt infused with ghost pepper and regret.",
+        "Perfect for rimming margarita glasses or ruining popcorn.",
+        "A condiment that asks existential questions."
+      ],
+      "specifications": {
+        "origin": "Artisanal salt mines of sorrow",
+        "scovilleUnits": "800,000 - 1,000,000",
+        "flavorProfile": "Salty, crunchy, immediately regrettable.",
+        "uses": "Margaritas, popcorn, bad decisions.",
+        "warning": "Named accurately."
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "rating": 5,
+      "title": "This is the real deal!",
+      "text": "Used Gina for my spiciest NEIPA, and the aroma is absolutely incredible. Poured hazy, with intense notes of grapefruit and passionfruit. A must-have for any hop-forward beer!",
+      "author": "ChillHead_27",
+      "avatar": "./assets/avatars/user1.jpg"
+    },
+    {
+      "id": "2",
+      "rating": 4,
+      "title": "Painfully Delicious",
+      "text": "Beyond the beautiful, brutal heat, there's a really nice fruity flavor. I used it to make a spicy mayo and it's incredible. Just be careful, it's not forgiving.",
+      "author": "SpiceMasochist",
+      "avatar": "./assets/avatars/user2.jpg"
+    },
+    {
+      "id": "3",
+      "rating": 1,
+      "title": "I've Made A Huge Mistake",
+      "text": "My friend dared me. It's been an hour. I can see sounds. My disappointment is immeasurable and my day is ruined. This is a weapon, not a spice.",
+      "author": "RegretfulRookie",
+      "avatar": "./assets/avatars/user3.jpg"
+    },
+    {
+      "id": "4",
+      "rating": 5,
+      "title": "Perfect for my collection",
+      "text": "I collect hot peppers from around the world. This one is among the best in quality and flavor intensity. Highly recommend!",
+      "author": "HeatCollector",
+      "avatar": "./assets/avatars/user4.jpg"
+    },
+    {
+      "id": "5",
+      "rating": 5,
+      "title": "Flavor explosion!",
+      "text": "Added a pinch to my soup - family loved it! The heat is balanced, doesn't kill the dish's flavor.",
+      "author": "HomeChef",
+      "avatar": "./assets/avatars/user5.jpg"
+    },
+    {
+      "id": "6",
+      "rating": 3,
+      "title": "Too hot for me",
+      "text": "I thought I was ready. I was not ready. But the quality is good, just need to be more careful with dosage.",
+      "author": "SpiceNovice",
+      "avatar": "./assets/avatars/user6.jpg"
+    },
+    {
+      "id": "7",
+      "rating": 5,
+      "title": "Best gift for heat lovers",
+      "text": "Gave this to my friend for his birthday. Now he only orders from here. Great packaging, fast delivery.",
+      "author": "GenerousFriend",
+      "avatar": "./assets/avatars/user7.jpg"
+    },
+    {
+      "id": "8",
+      "rating": 4,
+      "title": "Great sauce, but careful!",
+      "text": "Amazing taste, but after the first spoon I realized I overestimated myself. Now I know the limit!",
+      "author": "LearningFromMistakes",
+      "avatar": "./assets/avatars/user8.jpg"
+    },
+    {
+      "id": "9",
+      "rating": 5,
+      "title": "Professional quality",
+      "text": "I'm a chef, use this in my restaurant. Guests love dishes with this pepper. Will order in bulk.",
+      "author": "ChefPro",
+      "avatar": "./assets/avatars/user9.jpg"
+    },
+    {
+      "id": "10",
+      "rating": 2,
+      "title": "Not for the faint of heart",
+      "text": "Thought I could handle it. I could not. Respect to those who can tame this monster.",
+      "author": "AdmittingDefeat",
+      "avatar": "./assets/avatars/user10.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "email": "alice@gmail.com",
+      "password": "123",
+      "token": "alice-token"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<section class="product-details">
+  <div class="product-details__content">
+    <div class="product-details__image">
+      <img [src]="product?.image" [alt]="product?.title" />
+    </div>
+    <div class="product-details__info">
+      <h1 class="product-details__title">{{product?.title}}</h1>
+      <span class="product-details__unit">{{product?.unit}}</span>
+      <p class="product-details__price">{{product?.price | currency:'USD':'symbol':'1.2-2'}}</p>
+
+      <div class="product-details__description">
+        <p *ngFor="let paragraph of product?.description">{{ paragraph }}</p>
+      </div>
+
+      <div class="product-details__actions">
+        <div class="product-details__cart-control">
+          <button *ngIf="productAmount === 0" class="product-details__btn product-details__btn--add" (click)="addToBasket()">
+            Add to Cart
+          </button>
+          <div *ngIf="productAmount > 0" class="product-details__counter">
+            <button class="product-details__counter-btn" (click)="decrementAmount()">–</button>
+            <span class="product-details__counter-value">{{ productAmount }} in cart</span>
+            <button class="product-details__counter-btn" (click)="incrementAmount()">+</button>
+          </div>
+        </div>
+
+        <button class="product-details__btn product-details__btn--secondary" (click)="goToBasket()">
+          {{ getTotalItemsInBasket() === 0 ? 'Cart (Empty)' : 'Go to Cart' }}
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<app-technical-specifications
+  [specifications]="product?.specifications">
+</app-technical-specifications>
+
+<app-reviews-list></app-reviews-list>

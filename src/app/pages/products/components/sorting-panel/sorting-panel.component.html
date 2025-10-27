@@ -1,0 +1,46 @@
+<div class="sorting-panel">
+  <div class="sorting-panel__search">
+    <input
+      type="text"
+      class="sorting-panel__input"
+      placeholder="Find your pain"
+      disabled
+    />
+    <button class="sorting-panel__search-btn" disabled>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="sorting-panel__buttons">
+    <button
+      class="sorting-panel__btn sorting-panel__btn--active"
+      [class.sorting-panel__btn--active]="activeSort === 'new'"
+      (click)="setSort('new')"
+    >
+      New
+    </button>
+    <button
+      class="sorting-panel__btn"
+      [class.sorting-panel__btn--active]="activeSort === 'price-low'"
+      (click)="setSort('price-low')"
+    >
+      Price Low
+    </button>
+    <button
+      class="sorting-panel__btn"
+      [class.sorting-panel__btn--active]="activeSort === 'price-high'"
+      (click)="setSort('price-high')"
+    >
+      Price High
+    </button>
+    <button
+      class="sorting-panel__btn sorting-panel__btn--scoville"
+      disabled
+    >
+      Scoville Rating
+    </button>
+  </div>
+</div>
